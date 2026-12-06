@@ -54,17 +54,7 @@ root@cyber-nexus:~# ./decrypt_target_profile.sh --key=0x8F9A2C
 root@cyber-nexus:~# shred -uz /var/log/auth.log
 root@cyber-nexus:~# exit
 ```
-<div align="center">
 
-<img src="https://img.shields.io/badge/IBM-052FAD?style=for-the-badge&logo=ibm&logoColor=white" />
-<img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
-<img src="https://img.shields.io/badge/NVIDIA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
-<img src="https://img.shields.io/badge/DeepLearning.AI-1A1A2E?style=for-the-badge" />
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-<img src="https://img.shields.io/badge/Certifications-18%2B-00F5FF?style=for-the-badge&labelColor=0D1117" />
-
-</div>
 
 <h2 align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=500&color=00FF41&center=true&vCenter=true&width=800&height=50&lines=TECHNICAL+ARSENAL+%2F%2F+THE+TOOLKIT;CODE+%C2%B7+CLOUD+%C2%B7+OFFENSIVE+%C2%B7+DEFENSIVE;ZERO-TRUST+SECURITY+%C2%B7+AI+%C2%B7+DEVOPS" alt="Typing SVG" />
